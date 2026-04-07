@@ -1,0 +1,9 @@
+{
+  "name": "Azkar Ultimate",
+  "short_name": "Azkar",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000",
+  "theme_color": "#27ae60",
+  "icons": [{"src":"icon.png","sizes":"192x192","type":"image/png"}]
+}

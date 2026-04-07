@@ -1,0 +1,12 @@
+azkar-ultimate/
+│── index.html
+│── style.css
+│── app.js
+│── manifest.json
+│── service-worker.js
+│── /audio
+│    ├── morning1.mp3
+│    ├── morning2.mp3
+│    ├── evening1.mp3
+│    └── evening2.mp3
+│── icon.png
